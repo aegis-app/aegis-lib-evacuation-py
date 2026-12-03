@@ -78,4 +78,4 @@ __all__ = [
     "yahoo_evacuation_url",
 ]
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
