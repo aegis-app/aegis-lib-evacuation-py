@@ -1,0 +1,36 @@
+{
+  "cityName": "綾瀬市",
+  "headline": "令和８年台風第２５号",
+  "announcedAt": "2026/09/21 14:52",
+  "districts": [
+    {
+      "name": "落合北7丁目、上土棚北3丁目、上土棚中1丁目の 土砂災害警戒区域",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/09/21 14:20",
+      "households": 22,
+      "people": 40
+    },
+    {
+      "name": "落合北3丁目の土砂災害警戒区域",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/09/21 14:20",
+      "households": 0,
+      "people": 0
+    },
+    {
+      "name": "土砂災害警戒区域",
+      "category": "高齢者等避難",
+      "level": 3,
+      "status": "issued",
+      "issuedAt": "2026/09/21 12:50",
+      "households": null,
+      "people": null
+    }
+  ],
+  "totalHouseholds": 22,
+  "totalPeople": 40
+}

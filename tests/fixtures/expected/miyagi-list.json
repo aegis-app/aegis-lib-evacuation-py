@@ -1,0 +1,51 @@
+[
+  {
+    "cityName": "山元町",
+    "status": "lifted",
+    "headline": "2025年12月12日_震度4",
+    "announcedAt": "2025/12/12 14:35",
+    "detailPath": "/P_PUB_VF_EvaInfoDetails?pid=a55RA000018cl0oYAA&type=&year=2025&city="
+  },
+  {
+    "cityName": "利府町",
+    "status": "lifted",
+    "headline": "2025年12月12日_震度4",
+    "announcedAt": "2025/12/12 14:32",
+    "detailPath": "/P_PUB_VF_EvaInfoDetails?pid=a55RA000018cn4DYAQ&type=&year=2025&city="
+  },
+  {
+    "cityName": "気仙沼市",
+    "status": "lifted",
+    "headline": "2025年12月12日_震度4",
+    "announcedAt": "2025/12/12 14:23",
+    "detailPath": "/P_PUB_VF_EvaInfoDetails?pid=a55RA000018bhCHYAY&type=&year=2025&city="
+  },
+  {
+    "cityName": "仙台市泉区",
+    "status": "lifted",
+    "headline": "2025年12月12日_震度4",
+    "announcedAt": "2025/12/12 14:18",
+    "detailPath": "/P_PUB_VF_EvaInfoDetails?pid=a55RA000018cW4zYAE&type=&year=2025&city="
+  },
+  {
+    "cityName": "仙台市太白区",
+    "status": "lifted",
+    "headline": "2025年12月12日_震度4",
+    "announcedAt": "2025/12/12 14:18",
+    "detailPath": "/P_PUB_VF_EvaInfoDetails?pid=a55RA000018bf95YAA&type=&year=2025&city="
+  },
+  {
+    "cityName": "仙台市若林区",
+    "status": "lifted",
+    "headline": "2025年12月12日_震度4",
+    "announcedAt": "2025/12/12 14:18",
+    "detailPath": "/P_PUB_VF_EvaInfoDetails?pid=a55RA000018ZufPYAS&type=&year=2025&city="
+  },
+  {
+    "cityName": "仙台市宮城野区",
+    "status": "lifted",
+    "headline": "2025年12月12日_震度4",
+    "announcedAt": "2025/12/12 14:18",
+    "detailPath": "/P_PUB_VF_EvaInfoDetails?pid=a55RA000018YeCIYA0&type=&year=2025&city="
+  }
+]

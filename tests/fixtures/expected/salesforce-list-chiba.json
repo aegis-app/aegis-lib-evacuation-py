@@ -1,0 +1,44 @@
+[
+  {
+    "cityName": "南房総市",
+    "status": "lifted",
+    "headline": "2026年11月5日の大雨",
+    "announcedAt": "2026/11/05 08:00",
+    "detailPath": "/PUB_VF_Detail_Hinan?pid=a3iTK000010LRBBYA4"
+  },
+  {
+    "cityName": "館山市",
+    "status": "lifted",
+    "headline": "2026年11月5日の大雨",
+    "announcedAt": "2026/11/05 07:57",
+    "detailPath": "/PUB_VF_Detail_Hinan?pid=a3iTK000010LKGJYA4"
+  },
+  {
+    "cityName": "南房総市",
+    "status": "issued",
+    "headline": "2026年11月5日の大雨",
+    "announcedAt": "2026/11/05 01:05",
+    "detailPath": "/PUB_VF_Detail_Hinan?pid=a3iTK000010JHeAYAW"
+  },
+  {
+    "cityName": "南房総市",
+    "status": "issued",
+    "headline": "2026年11月5日の大雨",
+    "announcedAt": "2026/11/05 00:06",
+    "detailPath": "/PUB_VF_Detail_Hinan?pid=a3iTK000010J2NPYA0"
+  },
+  {
+    "cityName": "八千代市",
+    "status": "lifted",
+    "headline": "2026年08月11日 【台風15号】千葉県暴風（雪）警報・注意報（暴風警報）",
+    "announcedAt": "2026/08/13 20:41",
+    "detailPath": "/PUB_VF_Detail_Hinan?pid=a3iTK00000oE17ZYAS"
+  },
+  {
+    "cityName": "市原市",
+    "status": "lifted",
+    "headline": "令和8年台風第25号",
+    "announcedAt": "2026/09/22 11:10",
+    "detailPath": "/PUB_VF_Detail_Hinan?pid=a3iTK00000tX3aXYAS"
+  }
+]

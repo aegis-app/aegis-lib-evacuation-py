@@ -1,0 +1,81 @@
+{
+  "cityName": "市原市",
+  "headline": "令和8年台風第25号",
+  "announcedAt": "2026/09/21 06:49",
+  "districts": [
+    {
+      "name": "南総地区の土砂災害警戒区域及び土砂災害のおそれのある箇所",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/09/21 00:20",
+      "households": 963,
+      "people": 1849
+    },
+    {
+      "name": "加茂地区の土砂災害警戒区域及び土砂災害のおそれのある箇所",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/09/21 00:20",
+      "households": 556,
+      "people": 1029
+    },
+    {
+      "name": "村田川洪水浸水想定区域（市原・市津地区）",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/09/21 02:00",
+      "households": 129,
+      "people": 337
+    },
+    {
+      "name": "養老川洪水浸水想定区域（姉崎・市原・五井・三和・南総・加茂地区）",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/09/21 02:00",
+      "households": 29669,
+      "people": 55562
+    },
+    {
+      "name": "姉崎地区の土砂災害警戒区域及び土砂災害のおそれのある箇所",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/09/21 05:10",
+      "households": 1316,
+      "people": 2573
+    },
+    {
+      "name": "五井地区の土砂災害警戒区域及び土砂災害のおそれのある箇所",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/09/21 05:50",
+      "households": 463,
+      "people": 843
+    },
+    {
+      "name": "有秋地区の土砂災害警戒区域及び土砂災害のおそれのある箇所",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/09/21 05:50",
+      "households": 981,
+      "people": 1719
+    },
+    {
+      "name": "三和地区の土砂災害警戒区域及び土砂災害のおそれのある箇所",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/09/21 06:40",
+      "households": 311,
+      "people": 572
+    }
+  ],
+  "totalHouseholds": 34388,
+  "totalPeople": 64484
+}

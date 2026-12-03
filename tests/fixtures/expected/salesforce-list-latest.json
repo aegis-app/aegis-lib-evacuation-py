@@ -1,0 +1,86 @@
+[
+  {
+    "cityName": "横須賀市",
+    "status": "lifted",
+    "headline": "令和8年台風第25号",
+    "announcedAt": "2026/10/05 10:00",
+    "detailPath": "/PUB_VF_Detail_Hinan?pid=a3ihA00000018oLQAQ"
+  },
+  {
+    "cityName": "横浜市港北区",
+    "status": "lifted",
+    "headline": "2026年9月20日神奈川県大雨警報（レベル3大雨警報）南部・北部",
+    "announcedAt": "2026/10/01 15:03",
+    "detailPath": "/PUB_VF_Detail_Hinan?pid=a3ihA00000018htQAA"
+  },
+  {
+    "cityName": "横浜市磯子区",
+    "status": "lifted",
+    "headline": "2026年9月20日神奈川県大雨警報（レベル3大雨警報）南部・北部",
+    "announcedAt": "2026/09/25 17:09",
+    "detailPath": "/PUB_VF_Detail_Hinan?pid=a3ihA000000185BQAQ"
+  },
+  {
+    "cityName": "横浜市保土ケ谷区",
+    "status": "lifted",
+    "headline": "2026年9月20日神奈川県大雨警報（レベル3大雨警報）南部・北部",
+    "announcedAt": "2026/09/24 20:21",
+    "detailPath": "/PUB_VF_Detail_Hinan?pid=a3ihA000000180LQAQ"
+  },
+  {
+    "cityName": "横浜市中区",
+    "status": "issued",
+    "headline": "2026年9月20日神奈川県大雨警報（レベル3大雨警報）南部・北部",
+    "announcedAt": "2026/09/22 16:25",
+    "detailPath": "/PUB_VF_Detail_Hinan?pid=a3ihA00000017sHQAQ"
+  },
+  {
+    "cityName": "三浦市",
+    "status": "lifted",
+    "headline": "令和8年台風第25号",
+    "announcedAt": "2026/09/22 11:18",
+    "detailPath": "/PUB_VF_Detail_Hinan?pid=a3ihA00000017gzQAA"
+  },
+  {
+    "cityName": "横浜市鶴見区",
+    "status": "lifted",
+    "headline": "2026年9月20日神奈川県大雨警報（レベル3大雨警報）南部・北部",
+    "announcedAt": "2026/09/22 06:21",
+    "detailPath": "/PUB_VF_Detail_Hinan?pid=a3ihA00000017VhQAI"
+  },
+  {
+    "cityName": "葉山町",
+    "status": "lifted",
+    "headline": "令和8年台風第25号",
+    "announcedAt": "2026/09/22 05:02",
+    "detailPath": "/PUB_VF_Detail_Hinan?pid=a3ihA00000017M1QAI"
+  },
+  {
+    "cityName": "逗子市",
+    "status": "lifted",
+    "headline": "令和8年台風第25号",
+    "announcedAt": "2026/09/22 04:59",
+    "detailPath": "/PUB_VF_Detail_Hinan?pid=a3ihA00000017KPQAY"
+  },
+  {
+    "cityName": "横浜市栄区",
+    "status": "lifted",
+    "headline": "2026年9月20日神奈川県大雨警報（レベル3大雨警報）南部・北部",
+    "announcedAt": "2026/09/22 02:19",
+    "detailPath": "/PUB_VF_Detail_Hinan?pid=a3ihA00000017DxQAI"
+  },
+  {
+    "cityName": "横浜市港南区",
+    "status": "lifted",
+    "headline": "2026年9月20日神奈川県大雨警報（レベル3大雨警報）南部・北部",
+    "announcedAt": "2026/09/22 02:13",
+    "detailPath": "/PUB_VF_Detail_Hinan?pid=a3ihA00000017AjQAI"
+  },
+  {
+    "cityName": "横浜市戸塚区",
+    "status": "issued",
+    "headline": "2026年9月20日神奈川県大雨警報（レベル3大雨警報）南部・北部",
+    "announcedAt": "2026/09/22 00:57",
+    "detailPath": "/PUB_VF_Detail_Hinan?pid=a3ihA000000175tQAA"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "cityName": "木曽町",
+  "headline": "2026年09月09日 大雨・土砂",
+  "announcedAt": "2026/09/09 19:01",
+  "districts": [
+    {
+      "name": "開田高原柳又地区",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/09/09 15:40",
+      "households": null,
+      "people": 4
+    }
+  ],
+  "totalHouseholds": null,
+  "totalPeople": null
+}

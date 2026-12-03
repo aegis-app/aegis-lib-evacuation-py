@@ -1,0 +1,18 @@
+{
+  "cityName": "仙台市宮城野区",
+  "headline": "2025年12月08日_震度5弱",
+  "announcedAt": "2025/12/08 23:25",
+  "districts": [
+    {
+      "name": "海岸線や河口",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2025/12/08 23:23",
+      "households": null,
+      "people": null
+    }
+  ],
+  "totalHouseholds": 0,
+  "totalPeople": 0
+}

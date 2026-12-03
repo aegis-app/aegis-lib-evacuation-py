@@ -1,0 +1,324 @@
+{
+  "cityName": "太田市",
+  "headline": "2026年07月17日 群馬県気象警報・注意報（大雨警報）",
+  "announcedAt": "2026/07/18 05:24",
+  "districts": [
+    {
+      "name": "中江田南下江田",
+      "category": "高齢者等避難",
+      "level": 3,
+      "status": "issued",
+      "issuedAt": "2026/07/18 04:50",
+      "households": 342,
+      "people": 797
+    },
+    {
+      "name": "粕川町",
+      "category": "高齢者等避難",
+      "level": 3,
+      "status": "issued",
+      "issuedAt": "2026/07/18 04:50",
+      "households": 609,
+      "people": 1311
+    },
+    {
+      "name": "大舘安養寺",
+      "category": "高齢者等避難",
+      "level": 3,
+      "status": "issued",
+      "issuedAt": "2026/07/18 04:50",
+      "households": 421,
+      "people": 952
+    },
+    {
+      "name": "亀岡軽浜",
+      "category": "高齢者等避難",
+      "level": 3,
+      "status": "issued",
+      "issuedAt": "2026/07/18 04:50",
+      "households": 675,
+      "people": 1460
+    },
+    {
+      "name": "わかば",
+      "category": "高齢者等避難",
+      "level": 3,
+      "status": "issued",
+      "issuedAt": "2026/07/18 04:50",
+      "households": 498,
+      "people": 1152
+    },
+    {
+      "name": "尾島南部",
+      "category": "高齢者等避難",
+      "level": 3,
+      "status": "issued",
+      "issuedAt": "2026/07/18 04:50",
+      "households": 315,
+      "people": 702
+    },
+    {
+      "name": "尾島東部",
+      "category": "高齢者等避難",
+      "level": 3,
+      "status": "issued",
+      "issuedAt": "2026/07/18 04:50",
+      "households": 427,
+      "people": 1024
+    },
+    {
+      "name": "阿久津岩松",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/07/18 00:32",
+      "households": 749,
+      "people": 1743
+    },
+    {
+      "name": "尾島町",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/07/18 00:32",
+      "households": 598,
+      "people": 1282
+    },
+    {
+      "name": "西田島二区",
+      "category": "高齢者等避難",
+      "level": 3,
+      "status": "issued",
+      "issuedAt": "2026/07/18 04:50",
+      "households": 354,
+      "people": 696
+    },
+    {
+      "name": "西田島一区",
+      "category": "高齢者等避難",
+      "level": 3,
+      "status": "issued",
+      "issuedAt": "2026/07/18 04:50",
+      "households": 293,
+      "people": 629
+    },
+    {
+      "name": "古戸町",
+      "category": "高齢者等避難",
+      "level": 3,
+      "status": "issued",
+      "issuedAt": "2026/07/18 04:50",
+      "households": 425,
+      "people": 927
+    },
+    {
+      "name": "高林南町",
+      "category": "高齢者等避難",
+      "level": 3,
+      "status": "issued",
+      "issuedAt": "2026/07/18 04:50",
+      "households": 735,
+      "people": 1590
+    },
+    {
+      "name": "丸山七日市",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/07/17 17:24",
+      "households": 268,
+      "people": 572
+    },
+    {
+      "name": "吉沢町二区",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/07/17 17:24",
+      "households": 183,
+      "people": 349
+    },
+    {
+      "name": "吉沢町一区",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/07/17 17:24",
+      "households": 191,
+      "people": 433
+    },
+    {
+      "name": "緑町",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/07/17 17:24",
+      "households": 203,
+      "people": 432
+    },
+    {
+      "name": "東今泉町",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/07/17 17:24",
+      "households": 376,
+      "people": 841
+    },
+    {
+      "name": "中強戸",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/07/17 17:24",
+      "households": 72,
+      "people": 143
+    },
+    {
+      "name": "北金井町",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/07/17 17:24",
+      "households": 71,
+      "people": 147
+    },
+    {
+      "name": "北長岡",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/07/17 17:24",
+      "households": 48,
+      "people": 108
+    },
+    {
+      "name": "鶴生田町東",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/07/17 17:24",
+      "households": 540,
+      "people": 1260
+    },
+    {
+      "name": "長手町",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/07/17 17:24",
+      "households": 122,
+      "people": 258
+    },
+    {
+      "name": "大島町一区",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/07/17 17:24",
+      "households": 576,
+      "people": 1108
+    },
+    {
+      "name": "熊野町",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/07/17 17:24",
+      "households": 989,
+      "people": 1506
+    },
+    {
+      "name": "東金井町二区",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/07/17 17:24",
+      "households": 403,
+      "people": 759
+    },
+    {
+      "name": "東金井町一区",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/07/17 17:24",
+      "households": 444,
+      "people": 1054
+    },
+    {
+      "name": "八幡北",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/07/17 17:24",
+      "households": 155,
+      "people": 312
+    },
+    {
+      "name": "双葉町",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/07/17 17:24",
+      "households": 234,
+      "people": 477
+    },
+    {
+      "name": "入町",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/07/17 17:24",
+      "households": 304,
+      "people": 606
+    },
+    {
+      "name": "大門仲町",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/07/17 17:24",
+      "households": 197,
+      "people": 390
+    },
+    {
+      "name": "米沢町",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/07/17 20:42",
+      "households": 1084,
+      "people": 2351
+    },
+    {
+      "name": "細谷町",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/07/17 20:42",
+      "households": 1270,
+      "people": 2515
+    },
+    {
+      "name": "牛沢団地",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/07/17 20:42",
+      "households": 320,
+      "people": 709
+    },
+    {
+      "name": "牛沢町",
+      "category": "避難指示",
+      "level": 4,
+      "status": "issued",
+      "issuedAt": "2026/07/17 20:42",
+      "households": 740,
+      "people": 1671
+    }
+  ],
+  "totalHouseholds": 15231,
+  "totalPeople": 32266
+}
