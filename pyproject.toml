@@ -5,6 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "aegis-lib-evacuation"
 version = "0.1.1"
+license = {text = "MIT"}
 description = "避難情報 (都道府県防災ポータル + Yahoo!天気・災害) の取り込みライブラリ (Python 版、Aegis ハブ種別ライブラリ)"
 requires-python = ">=3.11"
 dependencies = ["aegis-lib-core>=0.1.0"]
