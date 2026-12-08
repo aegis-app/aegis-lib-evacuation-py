@@ -3,7 +3,7 @@
 避難情報 (都道府県防災ポータル + Yahoo!天気・災害フォールバック)
 の取り込みライブラリの Python 版。Node 版 `aegis-lib-evacuation`
 の移植で、外部の開発者が自分のプログラムへ解析処理を組み込める
-よう、両言語で同じ挙動を提供する (二言語方針は `../SPLIT-PLAN.md`
+よう、両言語で同じ挙動を提供する (二言語方針は `https://github.com/aegis-app/aegis-lib-core/blob/main/SPLIT-PLAN.md`
 参照)。
 
 - 変換 (`convert`): 公式ポータルの一覧 (Salesforce 共通基盤 /
